@@ -1,6 +1,10 @@
 # PROYECTO-SIMAI
 # Sistema de Monitoreo de la Anemia Infantil
 Proyecto SIMAI (Sistema de Monitoreo de la Anemia Infantil). Aplicación desarrollada con herramientas de programación y análisis de datos para el registro, seguimiento y monitoreo de información relacionada con la anemia infantil.
+
+# Aplicación publicada:
+https://simai-estadistica.shinyapps.io/proyecto_simai_shiny/
+
 # Herramientas utilizadas
 - C++: Programación y validación de datos
 - RStudio: Procesamiento y análisis de datos
